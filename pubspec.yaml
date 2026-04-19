@@ -1,0 +1,40 @@
+﻿name: personal_finance_dashboard
+description: "A comprehensive personal finance management app with CRUD, analytics, and visualization."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Charts
+  fl_chart: ^0.66.2
+
+  # Utilities
+  intl: ^0.19.0
+
+  # State management
+  provider: ^6.0.5
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+# Optional: Tambahkan font Inter (uncomment & pastikan file font ada)
+# fonts:
+#   - family: Inter
+#     fonts:
+#       - asset: fonts/Inter-Regular.ttf
+#       - asset: fonts/Inter-Bold.ttf
+#         weight: 700
